@@ -156,3 +156,5 @@ The graph reinforces the main finding by showing no relative drop in employment 
 This replication uses the original Card and Krueger data archive, constructs full-time-equivalent employment as empft + 0.5*emppt + nmgrs, and estimates the treatment effect using a simple difference-in-differences design. That setup follows the same core logic used in recent public replications of the paper.
 
 The main quantity of interest is the relative change in employment in New Jersey compared with Pennsylvania. The group means, the DiD estimate, and the regression coefficient on the interaction term all speak to the same question: whether the minimum wage increase reduced employment. Based on Card and Krueger’s original argument, a non-negative estimate would support their conclusion that employment did not fall in New Jersey relative to Pennsylvania.
+
+<!-- minor edit for PR -->
